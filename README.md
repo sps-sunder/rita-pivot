@@ -33,7 +33,7 @@ sudo chmod 755 /usr/local/bin/rita-pivot
 
 ## Configure
 
-Today it reads a YAML file in the same shape as the [RITA Alert Bridge](https://github.com/sps-sunder) (private) config. Only these keys are used:
+Today it reads a YAML file in the same shape as the RITA Alert Bridge config (an internal SPS tool). Only these keys are used:
 
 ```yaml
 client:
